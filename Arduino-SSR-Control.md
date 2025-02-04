@@ -4,6 +4,6 @@ Often you want to drive a solid-state-relay directly from an arduino pin. This i
 # Switch mode
 
 # Pulse-Packet mode
-For power devices like heaters or similar, power is regulated by cutting off a suitable numver of half waves from the mains voltage.
+For power devices like heaters or similar, power is regulated by cutting off a suitable number of half waves from the mains voltage.
 
-The algorithm used here grants for every power level 90...100) the shortest period possible.
+The algorithm used here grants for every power level (0...100) the shortest period possible.
